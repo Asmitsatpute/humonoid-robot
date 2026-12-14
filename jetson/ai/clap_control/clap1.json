@@ -1,0 +1,68 @@
+{
+    "clap1": {
+        "0": {
+            "current": 91,
+            "target": 93
+        },
+        "1": {
+            "current": 157,
+            "target": 155
+        },
+        "2": {
+            "current": 7,
+            "target": 5
+        },
+        "3": {
+            "current": 58,
+            "target": 57
+        },
+        "4": {
+            "current": 11,
+            "target": 9
+        },
+        "5": {
+            "current": 90,
+            "target": 90
+        },
+        "6": {
+            "current": 90,
+            "target": 90
+        },
+        "7": {
+            "current": 90,
+            "target": 90
+        },
+        "8": {
+            "current": 90,
+            "target": 90
+        },
+        "9": {
+            "current": 90,
+            "target": 90
+        },
+        "10": {
+            "current": 90,
+            "target": 90
+        },
+        "11": {
+            "current": 48,
+            "target": 50
+        },
+        "12": {
+            "current": 78,
+            "target": 80
+        },
+        "13": {
+            "current": 177,
+            "target": 179
+        },
+        "14": {
+            "current": 152,
+            "target": 150
+        },
+        "15": {
+            "current": 80,
+            "target": 82
+        }
+    }
+}
