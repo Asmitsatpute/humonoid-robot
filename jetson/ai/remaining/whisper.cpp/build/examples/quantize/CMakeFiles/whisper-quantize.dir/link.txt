@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/whisper-quantize.dir/quantize.cpp.o -o ../../bin/whisper-quantize  -Wl,-rpath,/home/vivek/simuone_ai_ws/whisper.cpp/build/bin: ../libcommon.a ../../bin/libwhisper.so.1.9.5 ../../bin/libggml.so.0.27.0 ../../bin/libggml-cpu.so.0.27.0 ../../bin/libggml-base.so.0.27.0 -ldl 
