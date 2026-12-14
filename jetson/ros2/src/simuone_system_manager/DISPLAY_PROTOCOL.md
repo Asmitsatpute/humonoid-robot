@@ -1,0 +1,126 @@
+# Simu-One Pico Display Protocol
+
+All commands are ASCII text terminated by a newline.
+
+## Core status
+
+TIME <hour> <minute>
+
+Example:
+TIME 18 30
+
+WIFI <ssid>
+
+Example:
+WIFI Simusoft
+
+IP <address>
+
+Example:
+IP 192.168.1.11
+
+JETSON <status>
+
+Example:
+JETSON CONNECTED
+
+USB <status>
+
+Example:
+USB READY
+
+## Guest screen
+
+Known person:
+
+GUEST Welcome|<name>
+
+Example:
+GUEST Welcome|Nikhilesh Shetty
+
+Unknown person:
+
+GUEST Namaste|
+
+Greeting complete:
+
+GREETING_DONE
+
+## Vision diagnostics
+
+VISION_CAMERA CONNECTED
+VISION_CAMERA OFFLINE
+
+VISION_FRAMES ACTIVE
+VISION_FRAMES STOPPED
+
+VISION_RECOGNITION READY
+VISION_RECOGNITION LOADING
+VISION_RECOGNITION OFFLINE
+
+VISION_DATABASE <count>
+
+Example:
+VISION_DATABASE 27
+
+VISION_FACE DETECTED
+VISION_FACE NO_FACE
+
+VISION_LAST <name>
+
+Example:
+VISION_LAST Nikhilesh Shetty
+
+## Motion diagnostics
+
+MOTION_CONTROLLER CONNECTED
+MOTION_CONTROLLER OFFLINE
+
+MOTION_DRIVER READY
+MOTION_DRIVER NOT_READY
+MOTION_DRIVER ERROR
+
+MOTION_SERVOS ENABLED
+MOTION_SERVOS DISABLED
+
+MOTION_ACTIVE <name>
+
+Example:
+MOTION_ACTIVE namaste_motion
+
+MOTION_SEQUENCE <status>
+
+Example:
+MOTION_SEQUENCE RUNNING
+
+MOTION_LAST <command>
+
+Example:
+MOTION_LAST seq namaste_motion
+
+## Speech diagnostics
+
+SPEECH_OUTPUT CONNECTED
+SPEECH_OUTPUT OFFLINE
+
+SPEECH_TTS READY
+SPEECH_TTS LOADING
+SPEECH_TTS OFFLINE
+
+SPEECH_PLAYBACK SPEAKING
+SPEECH_PLAYBACK IDLE
+
+SPEECH_DEVICE <device>
+
+Example:
+SPEECH_DEVICE BLUETOOTH
+
+SPEECH_VOLUME <0-100>
+
+Example:
+SPEECH_VOLUME 100
+
+SPEECH_LAST <phrase>
+
+Example:
+SPEECH_LAST Namaste Nikhilesh
