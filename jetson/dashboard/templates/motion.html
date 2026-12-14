@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simu-One Motion Studio</title>
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-box">
+        <img src="/static/img/simusoft_logo.png">
+    </div>
+
+    <div class="title-box">
+        <h1>SIMU-ONE MOTION STUDIO</h1>
+        <p>AUTHORIZED ENGINEERING ACCESS</p>
+    </div>
+
+    <div class="status-box">
+        <span>● PICO CONNECTED</span>
+        <small>COM: /dev/ttyACM0</small>
+        <a href="#" onclick="masterLogout()">LOGOUT</a>
+    </div>
+</header>
+
+<main class="layout">
+    <section class="card">
+        <h2>RIGHT ARM</h2>
+        <div id="rightArm"></div>
+    </section>
+
+    <section class="card">
+        <h2>LEFT ARM</h2>
+        <div id="leftArm"></div>
+    </section>
+
+    <section class="card">
+        <h2>POSE CONTROL</h2>
+
+        <select id="pose">
+            <option>home</option>
+            <option>namaste</option>
+            <option>namaste_mid</option>
+            <option>hii1</option>
+            <option>hii2</option>
+            <option>bye1</option>
+            <option>bye2</option>
+        </select>
+
+        <button onclick="savePose()">SAVE POSE</button>
+        <button onclick="playPose()">PLAY POSE</button>
+        <button onclick="loadPoses()">REFRESH POSES</button>
+
+        <h2>SEQUENCES</h2>
+        <button onclick="sendCmd('seq hii')">PLAY HII</button>
+        <button onclick="sendCmd('seq bye')">PLAY BYE</button>
+        <button onclick="sendCmd('seq namaste_motion')">PLAY NAMASTE</button>
+
+        <h2>TOOLS</h2>
+        <button onclick="sendCmd('where')">WHERE</button>
+        <button onclick="allHome()">ALL 90°</button>
+        <button class="danger">EMERGENCY STOP</button>
+    </section>
+
+    <section class="card">
+        <h2>POSE LIBRARY</h2>
+        <pre id="poseBox"></pre>
+    </section>
+
+    <section class="card free-card">
+        <h2>FREE / UNMAPPED CHANNELS</h2>
+        <div id="freeChannels"></div>
+    </section>
+
+    <section class="card console-card">
+        <h2>CONSOLE</h2>
+        <pre id="console"></pre>
+    </section>
+</main>
+
+<script>
+const joints = {{ joints|tojson }};
+</script>
+
+<script src="/static/js/dashboard.js"></script>
+
+<script>
+function masterLogout() {
+    localStorage.setItem("simuone_logout", Date.now());
+    window.location.href = "/logout";
+}
+
+window.addEventListener("storage", function(e) {
+    if (e.key === "simuone_logout") {
+        window.location.href = "/";
+    }
+});
+
+window.addEventListener("pageshow", function(event) {
+    if (event.persisted) {
+        window.location.reload();
+    }
+});
+</script>
+
+</body>
+</html>

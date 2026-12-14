@@ -1,0 +1,320 @@
+/* ===========================
+   SIMU-ONE MOTION STUDIO
+   Warm Engineering Theme
+=========================== */
+
+body{
+    margin:0;
+    background:#F6F2EC;
+    color:#2D2A26;
+    font-family:"Inter",Arial,sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    height:105px;
+    background:#FCFAF7;
+    border-bottom:2px solid #D9CDBF;
+
+    display:grid;
+    grid-template-columns:260px 1fr 260px;
+    align-items:center;
+
+    padding:0 24px;
+}
+
+.logo-box img{
+    width:210px;
+}
+
+.title-box{
+    text-align:center;
+}
+
+.title-box h1{
+    margin:0;
+    font-size:34px;
+    letter-spacing:4px;
+    color:#7A4E2D;
+}
+
+.title-box p{
+    margin-top:8px;
+    font-size:13px;
+    letter-spacing:5px;
+    color:#6D6257;
+    font-weight:600;
+}
+
+/* ================= STATUS ================= */
+
+.status-box{
+    text-align:right;
+    font-weight:bold;
+}
+
+.status-box span{
+    color:#4E7A4D;
+    font-size:17px;
+}
+
+.status-box small{
+    display:block;
+    margin-top:8px;
+    color:#6D6257;
+}
+
+.status-box a{
+    text-decoration:none;
+    color:#B34747;
+    font-size:17px;
+    font-weight:bold;
+}
+
+/* ================= LAYOUT ================= */
+
+.layout{
+    display:grid;
+    grid-template-columns:1fr 1fr 320px 320px;
+    gap:16px;
+    padding:18px;
+}
+
+/* ================= CARDS ================= */
+
+.card{
+
+    background:#FFFDF9;
+
+    border:1px solid #E3D8CA;
+
+    border-radius:14px;
+
+    padding:14px;
+
+    box-shadow:
+    0 4px 10px rgba(50,40,30,.05);
+}
+
+.card h2{
+
+    margin-top:0;
+
+    color:#9A5C28;
+
+    font-size:18px;
+
+    letter-spacing:.5px;
+}
+
+/* ================= SERVO CARD ================= */
+
+.joint{
+
+    margin-bottom:15px;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:1px solid #E8DED3;
+
+    background:#FFFEFC;
+
+    transition:.25s;
+}
+
+.joint:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.joint-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:10px;
+}
+
+.joint-name{
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    color:#2D2A26;
+}
+
+.channel{
+
+    color:#A46A3A;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+/* ================= SLIDER ================= */
+
+input[type=range]{
+
+    width:100%;
+
+    accent-color:#B86A32;
+
+    margin-top:8px;
+
+    margin-bottom:10px;
+}
+
+.angle-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:13px;
+
+    color:#4F463F;
+}
+
+.angle-row b{
+
+    color:#4E7A4D;
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+
+    width:100%;
+
+    padding:11px;
+
+    margin-top:8px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    font-size:14px;
+
+    background:#B86A32;
+
+    color:white;
+
+    transition:.2s;
+}
+
+button:hover{
+
+    background:#A45A25;
+}
+
+.danger{
+
+    background:#C94F4F;
+}
+
+.danger:hover{
+
+    background:#B53C3C;
+}
+
+/* ================= DROPDOWN ================= */
+
+select{
+
+    width:100%;
+
+    padding:11px;
+
+    border-radius:8px;
+
+    border:1px solid #D9CDBF;
+
+    background:white;
+
+    color:#2D2A26;
+
+    font-size:14px;
+
+    margin-bottom:8px;
+}
+
+/* ================= CONSOLE ================= */
+
+pre{
+
+    background:#FBF8F4;
+
+    border:1px solid #E4D9CB;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    color:#3B342E;
+
+    font-size:12px;
+
+    height:260px;
+
+    overflow-y:auto;
+}
+
+/* ================= FREE CHANNEL ================= */
+
+.free-card{
+
+    grid-column:span 2;
+}
+
+.free-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:10px;
+}
+
+/* ================= CONSOLE ================= */
+
+.console-card{
+
+    grid-column:span 2;
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ECE5DD;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#C6B4A3;
+
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#B79E89;
+}
